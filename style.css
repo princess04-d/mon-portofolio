@@ -36,6 +36,20 @@ max-width: 800px;
 margin: 2rem auto;
 padding: 0 1rem;
 }
+/* Animation d’entrée */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(20px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+main section {
+animation: fadeIn 1s ease-out;
+}
 section {
 margin-bottom: 2rem;
 }
